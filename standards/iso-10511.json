@@ -1,0 +1,323 @@
+{
+ "standard": "ISO 10511 THIN LOCK NUT",
+ "slug": "iso-10511",
+ "title": "ISO 10511 Thin Lock Nut Dimensions M3–M48 (DIN 985 Equivalent)",
+ "url": "https://lz-engineering.com/engineering-center/iso-10511/",
+ "source": "Compiled from published standard tables by Longze Engineering",
+ "verified": "2026-12-01",
+ "size_count": 22,
+ "sizes": {
+  "M3": {
+   "p_pitch": 0.5,
+   "da_max": 3.45,
+   "da_min": 3,
+   "dw_min": 4.6,
+   "e_min": 6.01,
+   "h_height_max": 4,
+   "h_height_min": 3.7,
+   "m_min": 1.65,
+   "s_nominal_max": 5.5,
+   "s_min": 5.32,
+   "weight_kg_1_000_pcs": 0.5
+  },
+  "M4": {
+   "p_pitch": 0.7,
+   "da_max": 4.6,
+   "da_min": 4,
+   "dw_min": 5.9,
+   "e_min": 7.66,
+   "h_height_max": 5,
+   "h_height_min": 4.7,
+   "m_min": 2.2,
+   "s_nominal_max": 7,
+   "s_min": 6.78,
+   "weight_kg_1_000_pcs": 1
+  },
+  "M5": {
+   "p_pitch": 0.8,
+   "da_max": 5.75,
+   "da_min": 5,
+   "dw_min": 6.9,
+   "e_min": 8.79,
+   "h_height_max": 5,
+   "h_height_min": 4.7,
+   "m_min": 2.75,
+   "s_nominal_max": 8,
+   "s_min": 7.78,
+   "weight_kg_1_000_pcs": 1.4
+  },
+  "M6": {
+   "p_pitch": 1,
+   "da_max": 6.75,
+   "da_min": 6,
+   "dw_min": 8.9,
+   "e_min": 11.05,
+   "h_height_max": 6,
+   "h_height_min": 5.7,
+   "m_min": 3.3,
+   "s_nominal_max": 10,
+   "s_min": 9.78,
+   "weight_kg_1_000_pcs": 2.4
+  },
+  "M7": {
+   "p_pitch": 1,
+   "da_max": 7.75,
+   "da_min": 7,
+   "dw_min": 9.6,
+   "e_min": 12.12,
+   "h_height_max": 7.5,
+   "h_height_min": 7.14,
+   "m_min": 3.85,
+   "s_nominal_max": 11,
+   "s_min": 10.73,
+   "weight_kg_1_000_pcs": 3
+  },
+  "M8": {
+   "p_pitch": 1.25,
+   "da_max": 8.75,
+   "da_min": 8,
+   "dw_min": 11.6,
+   "e_min": 14.38,
+   "h_height_max": 8,
+   "h_height_min": 7.64,
+   "m_min": 4.4,
+   "s_nominal_max": 13,
+   "s_min": 12.73,
+   "weight_kg_1_000_pcs": 5.1
+  },
+  "M10": {
+   "p_pitch": 1.5,
+   "da_max": 10.8,
+   "da_min": 10,
+   "dw_min": 15.6,
+   "e_min": 18.9,
+   "h_height_max": 10,
+   "h_height_min": 9.64,
+   "m_min": 5.5,
+   "s_nominal_max": 17,
+   "s_min": 16.73,
+   "weight_kg_1_000_pcs": 10.6
+  },
+  "M12": {
+   "p_pitch": 1.75,
+   "da_max": 13,
+   "da_min": 12,
+   "dw_min": 17.4,
+   "e_min": 21.1,
+   "h_height_max": 12,
+   "h_height_min": 11.57,
+   "m_min": 6.6,
+   "s_nominal_max": 19,
+   "s_min": 18.67,
+   "weight_kg_1_000_pcs": 17.2
+  },
+  "M14": {
+   "p_pitch": 2,
+   "da_max": 15.1,
+   "da_min": 14,
+   "dw_min": 20.5,
+   "e_min": 24.49,
+   "h_height_max": 14,
+   "h_height_min": 13.3,
+   "m_min": 7.7,
+   "s_nominal_max": 22,
+   "s_min": 21.67,
+   "weight_kg_1_000_pcs": 26
+  },
+  "M16": {
+   "p_pitch": 2,
+   "da_max": 17.3,
+   "da_min": 16,
+   "dw_min": 22.5,
+   "e_min": 26.75,
+   "h_height_max": 16,
+   "h_height_min": 15.3,
+   "m_min": 8.8,
+   "s_nominal_max": 24,
+   "s_min": 23.67,
+   "weight_kg_1_000_pcs": 34
+  },
+  "M18": {
+   "p_pitch": 2.5,
+   "da_max": 19.5,
+   "da_min": 18,
+   "dw_min": 24.9,
+   "e_min": 29.56,
+   "h_height_max": 18.5,
+   "h_height_min": 17.66,
+   "m_min": 9.9,
+   "s_nominal_max": 27,
+   "s_min": 26.16,
+   "weight_kg_1_000_pcs": 45
+  },
+  "M20": {
+   "p_pitch": 2.5,
+   "da_max": 21.6,
+   "da_min": 20,
+   "dw_min": 27.7,
+   "e_min": 32.95,
+   "h_height_max": 20,
+   "h_height_min": 18.7,
+   "m_min": 11,
+   "s_nominal_max": 30,
+   "s_min": 29.16,
+   "weight_kg_1_000_pcs": 65
+  },
+  "M22": {
+   "p_pitch": 2.5,
+   "da_max": 23.7,
+   "da_min": 22,
+   "dw_min": 29.5,
+   "e_min": 35.03,
+   "h_height_max": 22,
+   "h_height_min": 20.7,
+   "m_min": 12.2,
+   "s_nominal_max": 32,
+   "s_min": 31,
+   "weight_kg_1_000_pcs": 75
+  },
+  "M24": {
+   "p_pitch": 3,
+   "da_max": 25.9,
+   "da_min": 24,
+   "dw_min": 33.2,
+   "e_min": 39.55,
+   "h_height_max": 24,
+   "h_height_min": 22.7,
+   "m_min": 13.2,
+   "s_nominal_max": 36,
+   "s_min": 35,
+   "weight_kg_1_000_pcs": 100
+  },
+  "M27": {
+   "p_pitch": 3,
+   "da_max": 29.1,
+   "da_min": 27,
+   "dw_min": 38,
+   "e_min": 45.2,
+   "h_height_max": 27,
+   "h_height_min": 25.7,
+   "m_min": 14.8,
+   "s_nominal_max": 41,
+   "s_min": 40,
+   "weight_kg_1_000_pcs": 162
+  },
+  "M30": {
+   "p_pitch": 3.5,
+   "da_max": 32.4,
+   "da_min": 30,
+   "dw_min": 42.7,
+   "e_min": 50.85,
+   "h_height_max": 30,
+   "h_height_min": 28.7,
+   "m_min": 16.5,
+   "s_nominal_max": 46,
+   "s_min": 45,
+   "weight_kg_1_000_pcs": 212
+  },
+  "M33": {
+   "p_pitch": 3.5,
+   "da_max": 35.6,
+   "da_min": 33,
+   "dw_min": 46.6,
+   "e_min": 55.37,
+   "h_height_max": 33,
+   "h_height_min": 31.4,
+   "m_min": 18.2,
+   "s_nominal_max": 50,
+   "s_min": 46,
+   "weight_kg_1_000_pcs": 317
+  },
+  "M36": {
+   "p_pitch": 4,
+   "da_max": 38.9,
+   "da_min": 36,
+   "dw_min": 51.1,
+   "e_min": 60.79,
+   "h_height_max": 36,
+   "h_height_min": 34.4,
+   "m_min": 19.8,
+   "s_nominal_max": 55,
+   "s_min": 53.8,
+   "weight_kg_1_000_pcs": 415
+  },
+  "M39": {
+   "p_pitch": 4,
+   "da_max": 42.1,
+   "da_min": 39,
+   "dw_min": 55.9,
+   "e_min": 66.44,
+   "h_height_max": 39,
+   "h_height_min": 37.4,
+   "m_min": 21.5,
+   "s_nominal_max": 60,
+   "s_min": 58.8,
+   "weight_kg_1_000_pcs": 499
+  },
+  "M42": {
+   "p_pitch": 4.5,
+   "da_max": 45.4,
+   "da_min": 42,
+   "dw_min": 60.6,
+   "e_min": 72.09,
+   "h_height_max": 42,
+   "h_height_min": 40.4,
+   "m_min": 23.1,
+   "s_nominal_max": 65,
+   "s_min": 63.8,
+   "weight_kg_1_000_pcs": 628
+  },
+  "M45": {
+   "p_pitch": 4.5,
+   "da_max": 48.6,
+   "da_min": 45,
+   "dw_min": 64.7,
+   "e_min": 76.95,
+   "h_height_max": 45,
+   "h_height_min": 43.4,
+   "m_min": 24.8,
+   "s_nominal_max": 70,
+   "s_min": 68.1,
+   "weight_kg_1_000_pcs": 771
+  },
+  "M48": {
+   "p_pitch": 5,
+   "da_max": 51.8,
+   "da_min": 48,
+   "dw_min": 69.4,
+   "e_min": 82.6,
+   "h_height_max": 48,
+   "h_height_min": 46.4,
+   "m_min": 26.5,
+   "s_nominal_max": 75,
+   "s_min": 73.1,
+   "weight_kg_1_000_pcs": 998
+  }
+ },
+ "additional_tables": [
+  {
+   "headers": [
+    "Standard",
+    "Relationship",
+    "Note"
+   ],
+   "rows": [
+    [
+     "ISO 10511",
+     "Current standard; dimensionally identical",
+     "22/22 sizes match in our data"
+    ],
+    [
+     "ISO 7040",
+     "Standard-height version — not interchangeable",
+     "Taller nut (DIN 982)"
+    ],
+    [
+     "ASME B18.16.6 / B18.16.6M",
+     "Inch / metric series — not interchangeable",
+     "Different thread series and dimensions"
+    ]
+   ]
+  }
+ ]
+}

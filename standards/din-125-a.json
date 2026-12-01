@@ -1,0 +1,361 @@
+{
+ "standard": "DIN 125 A PLAIN WASHER",
+ "slug": "din-125-a",
+ "title": "DIN 125 A Plain Washer Dimensions (M1.6–M36), Weights & ISO 7089 Equivalence | Longze Engineering",
+ "url": "https://lz-engineering.com/engineering-center/din-125-a/",
+ "source": "Compiled from published standard tables by Longze Engineering",
+ "verified": "2026-12-01",
+ "size_count": 29,
+ "sizes": {
+  "M1.6": {
+   "size": 1.7,
+   "for_thread": "M1.6",
+   "d1_min": 1.7,
+   "d1_max": 1.84,
+   "d2_min": 3.7,
+   "d2_max": 4,
+   "h_min": 0.25,
+   "h_max": 0.35,
+   "weight_kg_1_000_pcs": 0.024
+  },
+  "M1.7": {
+   "size": 1.8,
+   "for_thread": "M1.7",
+   "d1_min": 1.8,
+   "d1_max": 1.94,
+   "d2_min": 4.2,
+   "d2_max": 4.5,
+   "h_min": 0.25,
+   "h_max": 0.35,
+   "weight_kg_1_000_pcs": 0.031
+  },
+  "M2": {
+   "size": 2.2,
+   "for_thread": "M2",
+   "d1_min": 2.2,
+   "d1_max": 2.34,
+   "d2_min": 4.7,
+   "d2_max": 5,
+   "h_min": 0.25,
+   "h_max": 0.35,
+   "weight_kg_1_000_pcs": 0.037
+  },
+  "M2.3": {
+   "size": 2.5,
+   "for_thread": "M2.3",
+   "d1_min": 2.5,
+   "d1_max": 2.64,
+   "d2_min": 5.7,
+   "d2_max": 6,
+   "h_min": 0.45,
+   "h_max": 0.55,
+   "weight_kg_1_000_pcs": 0.092
+  },
+  "M2.5": {
+   "size": 2.7,
+   "for_thread": "M2.5",
+   "d1_min": 2.7,
+   "d1_max": 2.84,
+   "d2_min": 5.7,
+   "d2_max": 6,
+   "h_min": 0.45,
+   "h_max": 0.55,
+   "weight_kg_1_000_pcs": 0.088
+  },
+  "M2.6": {
+   "size": 2.8,
+   "for_thread": "M2.6",
+   "d1_min": 2.8,
+   "d1_max": 2.94,
+   "d2_min": 6.64,
+   "d2_max": 7,
+   "h_min": 0.45,
+   "h_max": 0.55,
+   "weight_kg_1_000_pcs": 0.127
+  },
+  "M3": {
+   "size": 3.2,
+   "for_thread": "M3",
+   "d1_min": 3.2,
+   "d1_max": 3.38,
+   "d2_min": 6.64,
+   "d2_max": 7,
+   "h_min": 0.45,
+   "h_max": 0.55,
+   "weight_kg_1_000_pcs": 0.119
+  },
+  "M3.5": {
+   "size": 3.7,
+   "for_thread": "M3.5",
+   "d1_min": 3.7,
+   "d1_max": 3.88,
+   "d2_min": 7.64,
+   "d2_max": 8,
+   "h_min": 0.45,
+   "h_max": 0.55,
+   "weight_kg_1_000_pcs": 0.155
+  },
+  "M4": {
+   "size": 4.3,
+   "for_thread": "M4",
+   "d1_min": 4.3,
+   "d1_max": 4.48,
+   "d2_min": 8.64,
+   "d2_max": 9,
+   "h_min": 0.7,
+   "h_max": 0.9,
+   "weight_kg_1_000_pcs": 0.308
+  },
+  "M5": {
+   "size": 5.3,
+   "for_thread": "M5",
+   "d1_min": 5.3,
+   "d1_max": 5.48,
+   "d2_min": 9.64,
+   "d2_max": 10,
+   "h_min": 0.9,
+   "h_max": 1.1,
+   "weight_kg_1_000_pcs": 0.443
+  },
+  "M6": {
+   "size": 6.4,
+   "for_thread": "M6",
+   "d1_min": 6.4,
+   "d1_max": 6.62,
+   "d2_min": 11.57,
+   "d2_max": 12,
+   "h_min": 1.4,
+   "h_max": 1.8,
+   "weight_kg_1_000_pcs": 1.02
+  },
+  "M7": {
+   "size": 7.4,
+   "for_thread": "M7",
+   "d1_min": 7.4,
+   "d1_max": 7.62,
+   "d2_min": 13.57,
+   "d2_max": 14,
+   "h_min": 1.4,
+   "h_max": 1.8,
+   "weight_kg_1_000_pcs": 1.39
+  },
+  "M8": {
+   "size": 8.4,
+   "for_thread": "M8",
+   "d1_min": 8.4,
+   "d1_max": 8.62,
+   "d2_min": 15.57,
+   "d2_max": 16,
+   "h_min": 1.4,
+   "h_max": 1.8,
+   "weight_kg_1_000_pcs": 1.83
+  },
+  "M10": {
+   "size": 10.5,
+   "for_thread": "M10",
+   "d1_min": 10.5,
+   "d1_max": 10.77,
+   "d2_min": 19.48,
+   "d2_max": 20,
+   "h_min": 1.8,
+   "h_max": 2.2,
+   "weight_kg_1_000_pcs": 3.57
+  },
+  "M12": {
+   "size": 13,
+   "for_thread": "M12",
+   "d1_min": 13,
+   "d1_max": 13.27,
+   "d2_min": 23.48,
+   "d2_max": 24,
+   "h_min": 2.3,
+   "h_max": 2.7,
+   "weight_kg_1_000_pcs": 6.27
+  },
+  "M14": {
+   "size": 15,
+   "for_thread": "M14",
+   "d1_min": 15,
+   "d1_max": 15.27,
+   "d2_min": 27.48,
+   "d2_max": 28,
+   "h_min": 2.3,
+   "h_max": 2.7,
+   "weight_kg_1_000_pcs": 8.62
+  },
+  "M16": {
+   "size": 17,
+   "for_thread": "M16",
+   "d1_min": 17,
+   "d1_max": 17.27,
+   "d2_min": 29.48,
+   "d2_max": 30,
+   "h_min": 2.7,
+   "h_max": 3.3,
+   "weight_kg_1_000_pcs": 11.3
+  },
+  "M18": {
+   "size": 19,
+   "for_thread": "M18",
+   "d1_min": 19,
+   "d1_max": 19.33,
+   "d2_min": 33.38,
+   "d2_max": 34,
+   "h_min": 2.7,
+   "h_max": 3.3,
+   "weight_kg_1_000_pcs": 14.7
+  },
+  "M20": {
+   "size": 21,
+   "for_thread": "M20",
+   "d1_min": 21,
+   "d1_max": 21.33,
+   "d2_min": 36.38,
+   "d2_max": 37,
+   "h_min": 2.7,
+   "h_max": 3.3,
+   "weight_kg_1_000_pcs": 17.2
+  },
+  "M22": {
+   "size": 23,
+   "for_thread": "M22",
+   "d1_min": 23,
+   "d1_max": 23.33,
+   "d2_min": 38.38,
+   "d2_max": 39,
+   "h_min": 2.7,
+   "h_max": 3.3,
+   "weight_kg_1_000_pcs": 18.3
+  },
+  "M24": {
+   "size": 25,
+   "for_thread": "M24",
+   "d1_min": 25,
+   "d1_max": 25.33,
+   "d2_min": 43.38,
+   "d2_max": 44,
+   "h_min": 3.7,
+   "h_max": 4.3,
+   "weight_kg_1_000_pcs": 32.3
+  },
+  "M26": {
+   "size": 27,
+   "for_thread": "M26",
+   "d1_min": 27,
+   "d1_max": 27.33,
+   "d2_min": 49.38,
+   "d2_max": 50,
+   "h_min": 3.7,
+   "h_max": 4.3,
+   "weight_kg_1_000_pcs": 43.7
+  },
+  "M27": {
+   "size": 28,
+   "for_thread": "M27",
+   "d1_min": 28,
+   "d1_max": 28.33,
+   "d2_min": 49.38,
+   "d2_max": 50,
+   "h_min": 3.7,
+   "h_max": 4.3,
+   "weight_kg_1_000_pcs": 42.3
+  },
+  "M28": {
+   "size": 29,
+   "for_thread": "M28",
+   "d1_min": 29,
+   "d1_max": 29.33,
+   "d2_min": 49.38,
+   "d2_max": 50,
+   "h_min": 3.7,
+   "h_max": 4.3,
+   "weight_kg_1_000_pcs": 40.9
+  },
+  "M30": {
+   "size": 31,
+   "for_thread": "M30",
+   "d1_min": 31,
+   "d1_max": 31.39,
+   "d2_min": 55.26,
+   "d2_max": 56,
+   "h_min": 3.7,
+   "h_max": 4.3,
+   "weight_kg_1_000_pcs": 53.6
+  },
+  "M32": {
+   "size": 33,
+   "for_thread": "M32",
+   "d1_min": 33,
+   "d1_max": 33.62,
+   "d2_min": 58.8,
+   "d2_max": 60,
+   "h_min": 4.4,
+   "h_max": 5.6,
+   "weight_kg_1_000_pcs": 77.4
+  },
+  "M33": {
+   "size": 34,
+   "for_thread": "M33",
+   "d1_min": 34,
+   "d1_max": 34.62,
+   "d2_min": 58.8,
+   "d2_max": 60,
+   "h_min": 4.4,
+   "h_max": 5.6,
+   "weight_kg_1_000_pcs": 75.3
+  },
+  "M35": {
+   "size": 36,
+   "for_thread": "M35",
+   "d1_min": 36,
+   "d1_max": 36.62,
+   "d2_min": 64.8,
+   "d2_max": 66,
+   "h_min": 4.4,
+   "h_max": 5.6,
+   "weight_kg_1_000_pcs": 94.3
+  },
+  "M36": {
+   "size": 37,
+   "for_thread": "M36",
+   "d1_min": 37,
+   "d1_max": 37.62,
+   "d2_min": 64.8,
+   "d2_max": 66,
+   "h_min": 4.4,
+   "h_max": 5.6,
+   "weight_kg_1_000_pcs": 92.1
+  }
+ },
+ "additional_tables": [
+  {
+   "headers": [
+    "Standard",
+    "Relationship",
+    "Note"
+   ],
+   "rows": [
+    [
+     "ISO 7089:2000",
+     "Current standard; dimensionally identical",
+     "29/29 sizes match in our data"
+    ],
+    [
+     "DIN 125 B",
+     "Chamfered version of the same series",
+     "Use only when a chamfer is specified"
+    ],
+    [
+     "ISO 7090",
+     "Chamfered version (ISO)",
+     "Not interchangeable where the chamfer matters"
+    ],
+    [
+     "ASME B18.22.1",
+     "Inch series — not interchangeable",
+     "Different diameters and thicknesses"
+    ]
+   ]
+  }
+ ]
+}

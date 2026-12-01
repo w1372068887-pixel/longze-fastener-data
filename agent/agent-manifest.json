@@ -1,0 +1,42 @@
+{
+ "name": "Longze fastener standards data",
+ "version": "1.1.0",
+ "verified": "2026-12-01",
+ "landing_page": "https://lz-engineering.com/open-data/",
+ "json_index": "https://lz-engineering.com/data/standards/index.json",
+ "mcp_endpoint": "https://lz-engineering.com/mcp",
+ "agent_search": "https://lz-engineering.com/.well-known/search?q={query}",
+ "mcp_transport": "stateless JSON-RPC 2.0 over HTTP POST",
+ "mcp_tools": [
+  {
+   "name": "search_standards",
+   "args": [
+    "query"
+   ]
+  },
+  {
+   "name": "get_standard",
+   "args": [
+    "slug"
+   ]
+  },
+  {
+   "name": "get_dimensions",
+   "args": [
+    "slug",
+    "size"
+   ]
+  },
+  {
+   "name": "calculate_bolt_weight",
+   "args": [
+    "slug",
+    "size",
+    "length_mm",
+    "density?"
+   ]
+  }
+ ],
+ "license": "CC BY 4.0",
+ "citation": "https://lz-engineering.com/open-data/"
+}

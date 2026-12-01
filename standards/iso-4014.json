@@ -1,0 +1,34 @@
+{
+ "standard": "ISO 4014 Hex Bolts M6–M24: Dimensions for Machinery & Bolted Joints",
+ "slug": "iso-4014",
+ "title": "ISO 4014 Hex Bolts M6–M24: Dimensions for Machinery & Bolted Joints",
+ "url": "https://lz-engineering.com/engineering-center/iso-4014/",
+ "source": "Compiled from published standard tables by Longze Engineering",
+ "verified": "2026-12-01",
+ "size_count": 0,
+ "sizes": {},
+ "additional_tables": [
+  {
+   "headers": [
+    "Standard",
+    "Relationship",
+    "Match Type",
+    "Confidence"
+   ],
+   "rows": [
+    [
+     "DIN 931",
+     "Equivalent",
+     "Direct Match",
+     "1.0"
+    ],
+    [
+     "ISO 4017",
+     "Equivalent",
+     "Direct Match",
+     "1.0"
+    ]
+   ]
+  }
+ ]
+}

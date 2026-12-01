@@ -2,7 +2,7 @@
 
 Open dimensional data for common metric and imperial fastener standards.
 
-**872 records · 16 standards · CC BY 4.0.**
+**872 records · 16 standards · 12 per-standard JSON files · CC BY 4.0.**
 
 Maintained by [Longze Engineering](https://lz-engineering.com) (Hebei Longze Metal Products Manufacturing Co., Ltd.),
 a fastener manufacturer. We publish the dimensional data behind our size charts so that engineers,
@@ -135,3 +135,9 @@ Archived version: https://doi.org/10.5281/zenodo.23610421 (Zenodo DOI 10.5281/ze
 - Open data landing page: {DATA_URL}
 - Interactive size charts: {SITE_URL}/library/
 - Mechanical property reference: {SITE_URL}/mechanical-properties/
+
+## v1.1.0 additions (2026-12-01)
+
+- standards/ — one JSON file per standard with nominal dimensions, tolerances and weights where the standard defines them (din-933.json, iso-4032.json, iso-7089.json, ...), plus standards/index.json.
+- agent/agent-manifest.json — machine discovery manifest for AI agents: JSON index, MCP endpoint and tool list.
+- The same per-standard JSON files are published at https://lz-engineering.com/data/standards/ and are exposed through an MCP server at https://lz-engineering.com/mcp.

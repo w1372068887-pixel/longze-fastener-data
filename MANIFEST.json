@@ -1,49 +1,95 @@
 {
-  "dataset": "fastener-standards",
-  "version": "1.0.0",
-  "generated_at": "2026-10-24T05:29:54Z",
-  "records": 872,
-  "standards": 16,
-  "components": [
-    "bolt",
-    "nut",
-    "screw",
-    "spring washer",
-    "washer"
-  ],
-  "license": "CC BY 4.0",
-  "doi": "10.5281/zenodo.23610421",
-  "repository": "https://github.com/w1372068887-pixel/longze-fastener-data",
-  "landing_page": "https://lz-engineering.com/open-data/",
-  "files": {
-    "fastener-standards.csv": {
-      "sha256": "8a47ce048f0e8756e57d60ae7c93baae4a6377203c48cc874a820520bf017bf0",
-      "bytes": 96820
-    },
-    "fastener-standards.json": {
-      "sha256": "86418081ec1e44b4ca4b951a6562944919c9d02e6983c35c5839f68296f8f182",
-      "bytes": 382583
-    },
-    "README.md": {
-      "sha256": "841e2270dae779d94b6948c961bfe5f4b84c32ba11ce495ea952b8ce4652eac0",
-      "bytes": 7376
-    },
-    "LICENSE": {
-      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
-      "bytes": 18657
-    }
+ "dataset": "fastener-standards",
+ "version": "1.1.0",
+ "generated_at": "2026-12-01",
+ "records": 872,
+ "standards": 16,
+ "per_standard_json": 12,
+ "license": "CC BY 4.0",
+ "doi": "10.5281/zenodo.23610421",
+ "repository": "https://github.com/w1372068887-pixel/longze-fastener-data",
+ "landing_page": "https://lz-engineering.com/open-data/",
+ "mcp_endpoint": "https://lz-engineering.com/mcp",
+ "files": {
+  ".zenodo.json": {
+   "sha256": "22672e28c746126e51c5921fdb524f6bbf35cda335276cc11a0dd3aa9cb66a81",
+   "bytes": 2256
   },
-  "build_notes": {
-    "deduped_one_finish_per_grade": 602,
-    "skipped": {
-      "no-nominal": 16
-    },
-    "source_fallback_used": 2,
-    "mechanical_properties_withheld_by_component": {
-      "nut": 110,
-      "washer": 60,
-      "spring washer": 104
-    }
+  "agent/agent-manifest.json": {
+   "sha256": "bdd3e8cce3cdc8aaaa724a9c7aca0f92c3875f1841a5f67e4f607c83e2a2aa32",
+   "bytes": 880
   },
-  "builder": "scripts/build_open_data.py"
+  "CITATION.cff": {
+   "sha256": "ad6c1387898bb18094beb4b87d1606d17751e715ed9bae4f78dd706a391898ec",
+   "bytes": 974
+  },
+  "fastener-standards.csv": {
+   "sha256": "8a47ce048f0e8756e57d60ae7c93baae4a6377203c48cc874a820520bf017bf0",
+   "bytes": 96820
+  },
+  "fastener-standards.json": {
+   "sha256": "86418081ec1e44b4ca4b951a6562944919c9d02e6983c35c5839f68296f8f182",
+   "bytes": 382583
+  },
+  "LICENSE": {
+   "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+   "bytes": 18657
+  },
+  "README.md": {
+   "sha256": "4ae33a080b08a1003a9ba041ac5b0cbd39546fc8cc97d6d3a6f6c09a62160d93",
+   "bytes": 8068
+  },
+  "standards/din-125-a.json": {
+   "sha256": "98cb546df644c0e2aab32e46f2eb16e7c3b34bb60b877ae9f7b0bc8dcf1f6216",
+   "bytes": 6983
+  },
+  "standards/din-912.json": {
+   "sha256": "54eb65cf71e0b153132be067bb8057369cebae2c401d73dc8bc63efa7e239b2c",
+   "bytes": 11956
+  },
+  "standards/din-931.json": {
+   "sha256": "6876146e7f07852550abe1b0475306ed2a6d80d8ca4cba4b0902f697ed7037d4",
+   "bytes": 5477
+  },
+  "standards/din-933.json": {
+   "sha256": "3b2b1a603c5bb354880155ee3b6e061650b64a96f8553457dc7740ce5c7fafb5",
+   "bytes": 11341
+  },
+  "standards/din-934.json": {
+   "sha256": "48de03b6411341f3a68ec6e780da4c901d809a35ee74191825750f50000a51c8",
+   "bytes": 8490
+  },
+  "standards/din-985.json": {
+   "sha256": "ec137fec10ff3c47a9979490fce253716515f0af0241339f9a7dfb0c19d86155",
+   "bytes": 6565
+  },
+  "standards/index.json": {
+   "sha256": "ea8edea0d6dba09f302ed03e28ee499868c8ab26356f82793d81157a7f9e52cc",
+   "bytes": 2855
+  },
+  "standards/iso-10511.json": {
+   "sha256": "8e9ce267a212dcc0a2d7998433ea75270929451f7291ca3cfd3bb8d1c65ddc2c",
+   "bytes": 6534
+  },
+  "standards/iso-4014.json": {
+   "sha256": "210cfc4de07242e415faf1776a47c18332a470c70b59c021307d2735f21b1d5a",
+   "bytes": 734
+  },
+  "standards/iso-4017.json": {
+   "sha256": "e2079104a97591b82cae7c8ffba7c18fe04041959f200fcff9308dd8a5578f7f",
+   "bytes": 11334
+  },
+  "standards/iso-4032.json": {
+   "sha256": "82ff247dab5ea671b0cd8bc7bb18cb8bc73903e48be4d0b0a9c51ea027eea52c",
+   "bytes": 8521
+  },
+  "standards/iso-4762.json": {
+   "sha256": "2ee05a6cf70a7560dcf8b2547182145075e3f28585dfaf0e8aa282c5cc96a867",
+   "bytes": 11944
+  },
+  "standards/iso-7089.json": {
+   "sha256": "85e01f35233b7a706ff4fc221e1cb299cda91d46e4ba9fec028641405032f1f3",
+   "bytes": 6878
+  }
+ }
 }

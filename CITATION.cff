@@ -9,8 +9,8 @@ authors:
     website: "https://lz-engineering.com"
     affiliation: "Longze Engineering"
     address: "Handan, Hebei, China"
-version: 1.0.0
-date-released: "2026-10-23"
+version: 1.1.0
+date-released: "2026-12-01"
 license: CC-BY-4.0
 repository-code: "https://github.com/w1372068887-pixel/longze-fastener-data"
 url: "https://lz-engineering.com/open-data/"

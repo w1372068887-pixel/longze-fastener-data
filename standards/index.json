@@ -1,0 +1,92 @@
+{
+ "name": "Longze Engineering fastener standards data",
+ "description": "Machine-readable dimension and property data for common DIN, ISO and ASME fastener standards.",
+ "verified": "2026-12-01",
+ "license": "Compiled for reference; attribution to Longze Engineering requested.",
+ "standards": [
+  {
+   "slug": "din-933",
+   "standard": "DIN 933 HEX HEAD BOLT",
+   "sizes": 30,
+   "json": "/data/standards/din-933.json",
+   "page": "https://lz-engineering.com/engineering-center/din-933/"
+  },
+  {
+   "slug": "din-931",
+   "standard": "DIN 931 HEX BOLT",
+   "sizes": 20,
+   "json": "/data/standards/din-931.json",
+   "page": "https://lz-engineering.com/engineering-center/din-931/"
+  },
+  {
+   "slug": "din-934",
+   "standard": "DIN 934 HEX NUT",
+   "sizes": 29,
+   "json": "/data/standards/din-934.json",
+   "page": "https://lz-engineering.com/engineering-center/din-934/"
+  },
+  {
+   "slug": "din-912",
+   "standard": "DIN 912 SOCKET HEAD CAP SCREW",
+   "sizes": 20,
+   "json": "/data/standards/din-912.json",
+   "page": "https://lz-engineering.com/engineering-center/din-912/"
+  },
+  {
+   "slug": "iso-4014",
+   "standard": "ISO 4014 Hex Bolts M6–M24: Dimensions for Machinery & Bolted Joints",
+   "sizes": 0,
+   "json": "/data/standards/iso-4014.json",
+   "page": "https://lz-engineering.com/engineering-center/iso-4014/"
+  },
+  {
+   "slug": "iso-4017",
+   "standard": "ISO 4017 HEX HEAD SCREW",
+   "sizes": 30,
+   "json": "/data/standards/iso-4017.json",
+   "page": "https://lz-engineering.com/engineering-center/iso-4017/"
+  },
+  {
+   "slug": "iso-4032",
+   "standard": "ISO 4032 HEX NUT",
+   "sizes": 29,
+   "json": "/data/standards/iso-4032.json",
+   "page": "https://lz-engineering.com/engineering-center/iso-4032/"
+  },
+  {
+   "slug": "iso-4762",
+   "standard": "ISO 4762 SOCKET HEAD CAP SCREW",
+   "sizes": 20,
+   "json": "/data/standards/iso-4762.json",
+   "page": "https://lz-engineering.com/engineering-center/iso-4762/"
+  },
+  {
+   "slug": "din-125-a",
+   "standard": "DIN 125 A PLAIN WASHER",
+   "sizes": 29,
+   "json": "/data/standards/din-125-a.json",
+   "page": "https://lz-engineering.com/engineering-center/din-125-a/"
+  },
+  {
+   "slug": "iso-7089",
+   "standard": "ISO 7089 PLAIN WASHER",
+   "sizes": 29,
+   "json": "/data/standards/iso-7089.json",
+   "page": "https://lz-engineering.com/engineering-center/iso-7089/"
+  },
+  {
+   "slug": "din-985",
+   "standard": "DIN 985 NYLON INSERT LOCK NUT",
+   "sizes": 22,
+   "json": "/data/standards/din-985.json",
+   "page": "https://lz-engineering.com/engineering-center/din-985/"
+  },
+  {
+   "slug": "iso-10511",
+   "standard": "ISO 10511 THIN LOCK NUT",
+   "sizes": 22,
+   "json": "/data/standards/iso-10511.json",
+   "page": "https://lz-engineering.com/engineering-center/iso-10511/"
+  }
+ ]
+}

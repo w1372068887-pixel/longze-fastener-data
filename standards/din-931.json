@@ -1,0 +1,262 @@
+{
+ "standard": "DIN 931 HEX BOLT",
+ "slug": "din-931",
+ "title": "DIN 931 Hex Bolt Dimensions (M3–M64), Thread Lengths & ISO 4014 Differences | Longze Engineering",
+ "url": "https://lz-engineering.com/engineering-center/din-931/",
+ "source": "Compiled from published standard tables by Longze Engineering",
+ "verified": "2026-12-01",
+ "size_count": 20,
+ "sizes": {
+  "M3": {
+   "p_pitch": 0.5,
+   "k_head_height": 2,
+   "c_max": 0.4,
+   "c_min": 0.15,
+   "r_min": 0.1,
+   "s_din_931": 5.5,
+   "e_din_931": 6.01,
+   "b_thread_length_lengths_125_mm": 12
+  },
+  "M4": {
+   "p_pitch": 0.7,
+   "k_head_height": 2.8,
+   "c_max": 0.4,
+   "c_min": 0.15,
+   "r_min": 0.2,
+   "s_din_931": 7,
+   "e_din_931": 7.66,
+   "b_thread_length_lengths_125_mm": 14
+  },
+  "M5": {
+   "p_pitch": 0.8,
+   "k_head_height": 3.5,
+   "c_max": 0.5,
+   "c_min": 0.15,
+   "r_min": 0.2,
+   "s_din_931": 8,
+   "e_din_931": 8.79,
+   "b_thread_length_lengths_125_mm": 16
+  },
+  "M6": {
+   "p_pitch": 1,
+   "k_head_height": 4,
+   "c_max": 0.5,
+   "c_min": 0.15,
+   "r_min": 0.25,
+   "s_din_931": 10,
+   "e_din_931": 11.05,
+   "b_thread_length_lengths_125_mm": 18
+  },
+  "M8": {
+   "p_pitch": 1.25,
+   "k_head_height": 5.3,
+   "c_max": 0.6,
+   "c_min": 0.15,
+   "r_min": 0.4,
+   "s_din_931": 13,
+   "e_din_931": 14.38,
+   "b_thread_length_lengths_125_mm": 22
+  },
+  "M10": {
+   "p_pitch": 1.5,
+   "k_head_height": 6.4,
+   "c_max": 0.6,
+   "c_min": 0.15,
+   "r_min": 0.4,
+   "s_din_931": 17,
+   "e_din_931": 18.9,
+   "b_thread_length_lengths_125_mm": 26,
+   "size": "M10",
+   "din_931_s": 17,
+   "iso_4014_s": 16,
+   "din_931_e": 18.9,
+   "iso_4014_e": 17.77
+  },
+  "M12": {
+   "p_pitch": 1.75,
+   "k_head_height": 7.5,
+   "c_max": 0.6,
+   "c_min": 0.15,
+   "r_min": 0.6,
+   "s_din_931": 19,
+   "e_din_931": 21.1,
+   "b_thread_length_lengths_125_mm": 30,
+   "size": "M12",
+   "din_931_s": 19,
+   "iso_4014_s": 18,
+   "din_931_e": 21.1,
+   "iso_4014_e": 20.03
+  },
+  "M14": {
+   "p_pitch": 2,
+   "k_head_height": 8.8,
+   "c_max": 0.6,
+   "c_min": 0.15,
+   "r_min": 0.6,
+   "s_din_931": 22,
+   "e_din_931": 24.49,
+   "b_thread_length_lengths_125_mm": 34,
+   "size": "M14",
+   "din_931_s": 22,
+   "iso_4014_s": 21,
+   "din_931_e": 24.49,
+   "iso_4014_e": 23.36
+  },
+  "M16": {
+   "p_pitch": 2,
+   "k_head_height": 10,
+   "c_max": 0.8,
+   "c_min": 0.2,
+   "r_min": 0.6,
+   "s_din_931": 24,
+   "e_din_931": 26.75,
+   "b_thread_length_lengths_125_mm": 38
+  },
+  "M18": {
+   "p_pitch": 2.5,
+   "k_head_height": 11.5,
+   "c_max": 0.8,
+   "c_min": 0.2,
+   "r_min": 0.6,
+   "s_din_931": 27,
+   "e_din_931": 30.14,
+   "b_thread_length_lengths_125_mm": 42
+  },
+  "M20": {
+   "p_pitch": 2.5,
+   "k_head_height": 12.5,
+   "c_max": 0.8,
+   "c_min": 0.2,
+   "r_min": 0.8,
+   "s_din_931": 30,
+   "e_din_931": 33.53,
+   "b_thread_length_lengths_125_mm": 46
+  },
+  "M22": {
+   "p_pitch": 2.5,
+   "k_head_height": 14,
+   "c_max": 0.8,
+   "c_min": 0.2,
+   "r_min": 0.8,
+   "s_din_931": 32,
+   "e_din_931": 38.85,
+   "b_thread_length_lengths_125_mm": 50,
+   "size": "M22",
+   "din_931_s": 32,
+   "iso_4014_s": 34,
+   "din_931_e": 38.85,
+   "iso_4014_e": 37.72
+  },
+  "M24": {
+   "p_pitch": 3,
+   "k_head_height": 15,
+   "c_max": 0.8,
+   "c_min": 0.2,
+   "r_min": 0.8,
+   "s_din_931": 36,
+   "e_din_931": 39.98,
+   "b_thread_length_lengths_125_mm": 54
+  },
+  "M27": {
+   "p_pitch": 3,
+   "k_head_height": 17,
+   "c_max": 0.8,
+   "c_min": 0.2,
+   "r_min": 1,
+   "s_din_931": 41,
+   "e_din_931": 45.2,
+   "b_thread_length_lengths_125_mm": 60
+  },
+  "M30": {
+   "p_pitch": 3.5,
+   "k_head_height": 18.7,
+   "c_max": 0.8,
+   "c_min": 0.2,
+   "r_min": 1,
+   "s_din_931": 46,
+   "e_din_931": 50.85,
+   "b_thread_length_lengths_125_mm": 66
+  },
+  "M36": {
+   "p_pitch": 4,
+   "k_head_height": 22.5,
+   "c_max": 0.8,
+   "c_min": 0.2,
+   "r_min": 1,
+   "s_din_931": 55,
+   "e_din_931": 60.79,
+   "b_thread_length_lengths_125_mm": null
+  },
+  "M42": {
+   "p_pitch": 4.5,
+   "k_head_height": 26,
+   "c_max": 1,
+   "c_min": 0.3,
+   "r_min": 1.2,
+   "s_din_931": 65,
+   "e_din_931": 71.3,
+   "b_thread_length_lengths_125_mm": null
+  },
+  "M48": {
+   "p_pitch": 5,
+   "k_head_height": 30,
+   "c_max": 1,
+   "c_min": 0.3,
+   "r_min": 1.6,
+   "s_din_931": 75,
+   "e_din_931": 82.6,
+   "b_thread_length_lengths_125_mm": null
+  },
+  "M56": {
+   "p_pitch": 5.5,
+   "k_head_height": 35,
+   "c_max": 1,
+   "c_min": 0.3,
+   "r_min": 2,
+   "s_din_931": 85,
+   "e_din_931": 93.56,
+   "b_thread_length_lengths_125_mm": null
+  },
+  "M64": {
+   "p_pitch": 6,
+   "k_head_height": 40,
+   "c_max": 1,
+   "c_min": 0.3,
+   "r_min": 2,
+   "s_din_931": 95,
+   "e_din_931": 104.9,
+   "b_thread_length_lengths_125_mm": null
+  }
+ },
+ "additional_tables": [
+  {
+   "headers": [
+    "Standard",
+    "Relationship",
+    "Note"
+   ],
+   "rows": [
+    [
+     "ISO 4014:2022",
+     "Current standard; same heads and thread lengths",
+     "Across-flats differ for M10 / M12 / M14 / M22"
+    ],
+    [
+     "DIN 933",
+     "Fully threaded version",
+     "Same head dimensions"
+    ],
+    [
+     "GB/T 5782",
+     "Chinese adoption of ISO 4014",
+     "Metric thread, partial thread"
+    ],
+    [
+     "ASME B18.2.1",
+     "Inch series — not interchangeable",
+     "Different thread and head geometry"
+    ]
+   ]
+  }
+ ]
+}
