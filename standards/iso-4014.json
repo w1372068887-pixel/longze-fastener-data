@@ -30,5 +30,8 @@
     ]
    ]
   }
- ]
+ ],
+ "edition": "ISO 4014:2011 (designation known; verify against purchased standard text)",
+ "dimension_model": "fastener_dimensions.v2.json",
+ "dimension_status": "conditional"
 }

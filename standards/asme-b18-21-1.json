@@ -1,0 +1,57 @@
+{
+ "standard": "ASME B18.21.1 LOCK WASHER",
+ "slug": "asme-b18-21-1",
+ "title": "ASME B18.21.1 LOCK WASHER",
+ "url": "https://lz-engineering.com/engineering-center/asme-b18-21-1/",
+ "source": "internal DB + library pages",
+ "verification_status": "conditional",
+ "size_count": 9,
+ "sizes": {
+  "1/4": {
+   "h_nominal_mm": 1.57,
+   "dimension_status": "conditional",
+   "source": "internal DB"
+  },
+  "5/16": {
+   "h_nominal_mm": 1.98,
+   "dimension_status": "conditional",
+   "source": "internal DB"
+  },
+  "3/8": {
+   "h_nominal_mm": 2.39,
+   "dimension_status": "conditional",
+   "source": "internal DB"
+  },
+  "7/16": {
+   "h_nominal_mm": 2.77,
+   "dimension_status": "conditional",
+   "source": "internal DB"
+  },
+  "1/2": {
+   "h_nominal_mm": 3.17,
+   "dimension_status": "conditional",
+   "source": "internal DB"
+  },
+  "5/8": {
+   "h_nominal_mm": 3.96,
+   "dimension_status": "conditional",
+   "source": "internal DB"
+  },
+  "3/4": {
+   "h_nominal_mm": 4.78,
+   "dimension_status": "conditional",
+   "source": "internal DB"
+  },
+  "7/8": {
+   "h_nominal_mm": 5.56,
+   "dimension_status": "conditional",
+   "source": "internal DB"
+  },
+  "1-1/4": {
+   "h_nominal_mm": 7.92,
+   "dimension_status": "conditional",
+   "source": "internal DB"
+  }
+ },
+ "component": "lock_washer"
+}

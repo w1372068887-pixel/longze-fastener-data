@@ -4,7 +4,7 @@
  "generated_at": "2026-12-01",
  "records": 872,
  "standards": 16,
- "per_standard_json": 12,
+ "per_standard_json": 17,
  "license": "CC BY 4.0",
  "doi": "10.5281/zenodo.23610421",
  "repository": "https://github.com/w1372068887-pixel/longze-fastener-data",
@@ -36,64 +36,80 @@
    "bytes": 18657
   },
   "README.md": {
-   "sha256": "c9243d78971bd453e9986ae3dd6b2f58d8a3326cf435b57c845eaecfaa1bb7c1",
+   "sha256": "faf38aa9da4b7cb93b10b290489fb878b99821fd8f3f8f92f779e60201d132f1",
    "bytes": 8513
   },
   "standards/din-125-a.json": {
-   "sha256": "98cb546df644c0e2aab32e46f2eb16e7c3b34bb60b877ae9f7b0bc8dcf1f6216",
-   "bytes": 6983
+   "sha256": "1d926f47c87b1efa44f1addfd8bf0f3ec6361dfb4a124b5f0cfac87f1a69d249",
+   "bytes": 7074
   },
   "standards/din-912.json": {
-   "sha256": "54eb65cf71e0b153132be067bb8057369cebae2c401d73dc8bc63efa7e239b2c",
-   "bytes": 11956
+   "sha256": "2214e5d1dbe69f2e3f8c594d4abafa585ead74c25655c5c109a6f268cdfec7fb",
+   "bytes": 12045
   },
   "standards/din-931.json": {
-   "sha256": "6876146e7f07852550abe1b0475306ed2a6d80d8ca4cba4b0902f697ed7037d4",
-   "bytes": 5477
+   "sha256": "97b312a8e115e1e374e9f8d79ba36e4bc881873dcf879f929faf8fcb5d06492d",
+   "bytes": 10663
   },
   "standards/din-933.json": {
-   "sha256": "3b2b1a603c5bb354880155ee3b6e061650b64a96f8553457dc7740ce5c7fafb5",
-   "bytes": 11341
+   "sha256": "eebec32a0198f734f68948aa379590a5c2858c313ce8cb3ce4f6dfa8f9f23f75",
+   "bytes": 17656
   },
   "standards/din-934.json": {
-   "sha256": "48de03b6411341f3a68ec6e780da4c901d809a35ee74191825750f50000a51c8",
-   "bytes": 8490
+   "sha256": "ed1a9448671ff06fc81965d0297d12caacb49a78b5642930387a96012a154bfc",
+   "bytes": 13684
   },
   "standards/din-985.json": {
-   "sha256": "ec137fec10ff3c47a9979490fce253716515f0af0241339f9a7dfb0c19d86155",
-   "bytes": 6565
+   "sha256": "8099cdeeacf346de9d66dfa2c6f22105cd48077fff4f37d61376b7cfb5372c83",
+   "bytes": 6888
   },
   "standards/index.json": {
-   "sha256": "ea8edea0d6dba09f302ed03e28ee499868c8ab26356f82793d81157a7f9e52cc",
-   "bytes": 2855
+   "sha256": "7196f15ea5c7a7ac0658637d42452e6931f6c1b2accc69940d915733a98b294c",
+   "bytes": 3750
   },
   "standards/iso-10511.json": {
-   "sha256": "8e9ce267a212dcc0a2d7998433ea75270929451f7291ca3cfd3bb8d1c65ddc2c",
-   "bytes": 6534
+   "sha256": "57995fb867f6a4b51b36d055d9cbea591f513dba98e6c8f09a0a35f565366f20",
+   "bytes": 6824
   },
   "standards/iso-4014.json": {
-   "sha256": "210cfc4de07242e415faf1776a47c18332a470c70b59c021307d2735f21b1d5a",
-   "bytes": 734
+   "sha256": "5678f0c6088ec2ed69237d2374c34e7dad7ff0ed2eb58c89fa2e0980c8828d23",
+   "bytes": 913
   },
   "standards/iso-4017.json": {
-   "sha256": "e2079104a97591b82cae7c8ffba7c18fe04041959f200fcff9308dd8a5578f7f",
-   "bytes": 11334
+   "sha256": "2c7d0e83c086acf6e910996f235df8d62c90f2e422d92e9544a541584576546e",
+   "bytes": 17738
   },
   "standards/iso-4032.json": {
-   "sha256": "82ff247dab5ea671b0cd8bc7bb18cb8bc73903e48be4d0b0a9c51ea027eea52c",
-   "bytes": 8521
+   "sha256": "be64d542daa257e351c5eee95ea3822bb50f6265301121d20a041da89b4f2bf9",
+   "bytes": 13750
   },
   "standards/iso-4762.json": {
-   "sha256": "2ee05a6cf70a7560dcf8b2547182145075e3f28585dfaf0e8aa282c5cc96a867",
-   "bytes": 11944
+   "sha256": "6d28329b2888f21c2c5f559a1e11fbdbe2b024306c6285091503a2ea52a11360",
+   "bytes": 12034
   },
   "standards/iso-7089.json": {
-   "sha256": "85e01f35233b7a706ff4fc221e1cb299cda91d46e4ba9fec028641405032f1f3",
-   "bytes": 6878
+   "sha256": "1d4f178b753bf66526c691f6936364298a315afba0ab07f859188108681d8554",
+   "bytes": 10085
   },
   "dimension-ranges-v2.csv": {
    "sha256": "c504f50c979268007ef24e81ae90c0666752ab9f9660ca41dc3456d01258e7ee",
    "bytes": 15679
+  },
+  "standards/asme-b18-2-1.json": {
+   "sha256": "d96e11f8ed6305e3d1b6ed9b80d1038576ea563f1d1cb8af01a945f5f96a4dc3",
+   "bytes": 3311
+  },
+  "standards/asme-b18-2-2.json": {
+   "sha256": "279aec41866393acd754ac17628f75634250f4858881e335227d509734966496",
+   "bytes": 2767
+  },
+  "standards/asme-b18-21-1.json": {
+   "sha256": "cdcebb6025447f97a57db79bd48fc4f98ffa0635b71ac167ef0ced1b92fae146",
+   "bytes": 1338
+  },
+  "standards/asme-b18-3.json": {
+   "sha256": "1113c2bb8d68ff4c169a7ab760a1216d8426cef4dae77ba2b62ec82a5601d703",
+   "bytes": 2610
   }
  },
  "dimension_ranges": {

@@ -2,7 +2,7 @@
 
 Open dimensional data for common metric and imperial fastener standards.
 
-**872 records · 16 standards · 12 per-standard JSON files · CC BY 4.0.**
+**872 records · 16 standards · 16 per-standard JSON files · CC BY 4.0.**
 
 Maintained by [Longze Engineering](https://lz-engineering.com) (Hebei Longze Metal Products Manufacturing Co., Ltd.),
 a fastener manufacturer. We publish the dimensional data behind our size charts so that engineers,

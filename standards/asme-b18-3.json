@@ -1,0 +1,101 @@
+{
+ "standard": "ASME B18.3 SOCKET HEAD CAP SCREW",
+ "slug": "asme-b18-3",
+ "title": "ASME B18.3 SOCKET HEAD CAP SCREW",
+ "url": "https://lz-engineering.com/engineering-center/asme-b18-3/",
+ "source": "library size pages (compiled ranges)",
+ "verification_status": "conditional",
+ "size_count": 10,
+ "sizes": {
+  "1-1/4": {
+   "dk_min_mm": 47.04,
+   "dk_max_mm": 47.62,
+   "k_min_mm": 31.39,
+   "k_max_mm": 31.75,
+   "dimension_status": "conditional",
+   "source_size_page": "/library/asmeb183/1-1-4/"
+  },
+  "1/2": {
+   "dk_min_mm": 18.67,
+   "dk_max_mm": 19.05,
+   "k_min_mm": 12.5,
+   "k_max_mm": 12.7,
+   "thread_pitch_tpi": 13.0,
+   "dimension_status": "conditional",
+   "source_size_page": "/library/asmeb183/1-2/"
+  },
+  "1/4": {
+   "dk_min_mm": 9.27,
+   "dk_max_mm": 9.52,
+   "k_min_mm": 6.2,
+   "k_max_mm": 6.35,
+   "thread_pitch_tpi": 20.0,
+   "dimension_status": "conditional",
+   "source_size_page": "/library/asmeb183/1-4/"
+  },
+  "3/4": {
+   "dk_min_mm": 28.6,
+   "dk_max_mm": 28.6,
+   "k_min_mm": 19.1,
+   "k_max_mm": 19.1,
+   "thread_pitch_tpi": 10.0,
+   "dimension_status": "conditional",
+   "source_size_page": "/library/asmeb183/3-4/"
+  },
+  "3/8": {
+   "dk_min_mm": 14.3,
+   "dk_max_mm": 14.3,
+   "k_min_mm": 9.5,
+   "k_max_mm": 9.5,
+   "thread_pitch_tpi": 16.0,
+   "dimension_status": "conditional",
+   "source_size_page": "/library/asmeb183/3-8/"
+  },
+  "5/16": {
+   "dk_min_mm": 11.61,
+   "dk_max_mm": 11.91,
+   "k_min_mm": 7.77,
+   "k_max_mm": 7.92,
+   "thread_pitch_tpi": 18.0,
+   "dimension_status": "conditional",
+   "source_size_page": "/library/asmeb183/5-16/"
+  },
+  "5/8": {
+   "dk_min_mm": 23.39,
+   "dk_max_mm": 23.83,
+   "k_min_mm": 15.65,
+   "k_max_mm": 15.88,
+   "thread_pitch_tpi": 11.0,
+   "dimension_status": "conditional",
+   "source_size_page": "/library/asmeb183/5-8/"
+  },
+  "7/16": {
+   "dk_min_mm": 16.31,
+   "dk_max_mm": 16.66,
+   "k_min_mm": 10.92,
+   "k_max_mm": 11.13,
+   "thread_pitch_tpi": 14.0,
+   "dimension_status": "conditional",
+   "source_size_page": "/library/asmeb183/7-16/"
+  },
+  "7/8": {
+   "dk_min_mm": 32.84,
+   "dk_max_mm": 33.32,
+   "k_min_mm": 21.95,
+   "k_max_mm": 22.22,
+   "thread_pitch_tpi": 9.0,
+   "dimension_status": "conditional",
+   "source_size_page": "/library/asmeb183/7-8/"
+  },
+  "9/16": {
+   "dk_min_mm": 21.4,
+   "dk_max_mm": 21.4,
+   "k_min_mm": 14.3,
+   "k_max_mm": 14.3,
+   "thread_pitch_tpi": 12.0,
+   "dimension_status": "conditional",
+   "source_size_page": "/library/asmeb183/9-16/"
+  }
+ },
+ "component": "socket_screw"
+}

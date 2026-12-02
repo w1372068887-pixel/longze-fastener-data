@@ -5,7 +5,7 @@
  "url": "https://lz-engineering.com/engineering-center/iso-10511/",
  "source": "Compiled from published standard tables by Longze Engineering",
  "verified": "2026-12-01",
- "size_count": 22,
+ "size_count": 19,
  "sizes": {
   "M3": {
    "p_pitch": 0.5,
@@ -253,45 +253,6 @@
    "s_nominal_max": 60,
    "s_min": 58.8,
    "weight_kg_1_000_pcs": 499
-  },
-  "M42": {
-   "p_pitch": 4.5,
-   "da_max": 45.4,
-   "da_min": 42,
-   "dw_min": 60.6,
-   "e_min": 72.09,
-   "h_height_max": 42,
-   "h_height_min": 40.4,
-   "m_min": 23.1,
-   "s_nominal_max": 65,
-   "s_min": 63.8,
-   "weight_kg_1_000_pcs": 628
-  },
-  "M45": {
-   "p_pitch": 4.5,
-   "da_max": 48.6,
-   "da_min": 45,
-   "dw_min": 64.7,
-   "e_min": 76.95,
-   "h_height_max": 45,
-   "h_height_min": 43.4,
-   "m_min": 24.8,
-   "s_nominal_max": 70,
-   "s_min": 68.1,
-   "weight_kg_1_000_pcs": 771
-  },
-  "M48": {
-   "p_pitch": 5,
-   "da_max": 51.8,
-   "da_min": 48,
-   "dw_min": 69.4,
-   "e_min": 82.6,
-   "h_height_max": 48,
-   "h_height_min": 46.4,
-   "m_min": 26.5,
-   "s_nominal_max": 75,
-   "s_min": 73.1,
-   "weight_kg_1_000_pcs": 998
   }
  },
  "additional_tables": [
@@ -319,5 +280,50 @@
     ]
    ]
   }
- ]
+ ],
+ "edition": "ISO 10511:2025 (scope verified: M3-M39)",
+ "outside_standard_scope": {
+  "note": "ISO 10511:2025 covers M3-M39; these sizes were compiled from legacy DIN 985 practice and are outside the current standard scope",
+  "sizes": {
+   "M42": {
+    "p_pitch": 4.5,
+    "da_max": 45.4,
+    "da_min": 42,
+    "dw_min": 60.6,
+    "e_min": 72.09,
+    "h_height_max": 42,
+    "h_height_min": 40.4,
+    "m_min": 23.1,
+    "s_nominal_max": 65,
+    "s_min": 63.8,
+    "weight_kg_1_000_pcs": 628
+   },
+   "M45": {
+    "p_pitch": 4.5,
+    "da_max": 48.6,
+    "da_min": 45,
+    "dw_min": 64.7,
+    "e_min": 76.95,
+    "h_height_max": 45,
+    "h_height_min": 43.4,
+    "m_min": 24.8,
+    "s_nominal_max": 70,
+    "s_min": 68.1,
+    "weight_kg_1_000_pcs": 771
+   },
+   "M48": {
+    "p_pitch": 5,
+    "da_max": 51.8,
+    "da_min": 48,
+    "dw_min": 69.4,
+    "e_min": 82.6,
+    "h_height_max": 48,
+    "h_height_min": 46.4,
+    "m_min": 26.5,
+    "s_nominal_max": 75,
+    "s_min": 73.1,
+    "weight_kg_1_000_pcs": 998
+   }
+  }
+ }
 }
