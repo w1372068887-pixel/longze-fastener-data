@@ -4,7 +4,7 @@
  "generated_at": "2026-12-01",
  "records": 872,
  "standards": 16,
- "per_standard_json": 17,
+ "per_standard_json": 18,
  "license": "CC BY 4.0",
  "doi": "10.5281/zenodo.23610421",
  "repository": "https://github.com/w1372068887-pixel/longze-fastener-data",
@@ -64,8 +64,8 @@
    "bytes": 6888
   },
   "standards/index.json": {
-   "sha256": "7196f15ea5c7a7ac0658637d42452e6931f6c1b2accc69940d915733a98b294c",
-   "bytes": 3750
+   "sha256": "49285b5dafd1b2aa3e6fe819fbc5e6b5147e86ce2079b1e6cb6b63ffa822aa71",
+   "bytes": 3964
   },
   "standards/iso-10511.json": {
    "sha256": "57995fb867f6a4b51b36d055d9cbea591f513dba98e6c8f09a0a35f565366f20",
@@ -110,6 +110,10 @@
   "standards/asme-b18-3.json": {
    "sha256": "1113c2bb8d68ff4c169a7ab760a1216d8426cef4dae77ba2b62ec82a5601d703",
    "bytes": 2610
+  },
+  "standards/asme-b18-22-1.json": {
+   "sha256": "aa432592f4549e59da861e4ffd95922fba8fac4d746ddd415979e84d3a122767",
+   "bytes": 20876
   }
  },
  "dimension_ranges": {

@@ -115,6 +115,13 @@
    "sizes": 9,
    "json": "/data/standards/asme-b18-21-1.json",
    "page": "https://lz-engineering.com/engineering-center/asme-b18-21-1/"
+  },
+  {
+   "slug": "asme-b18-22-1",
+   "standard": "ASME B18.22.1 PLAIN WASHER",
+   "sizes": 27,
+   "json": "/data/standards/asme-b18-22-1.json",
+   "page": "https://lz-engineering.com/library/asmeb18221/"
   }
  ]
 }
