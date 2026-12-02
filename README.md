@@ -14,6 +14,7 @@ tooling engineers and software can use it without scraping pages.
 |---|---|---|
 | fastener-standards.csv | ~94 KB | Flat table, one row per standard + size + grade + finish |
 | fastener-standards.json | ~373 KB | Same data, JSON array |
+| dimension-ranges-v2.csv | ranges | Machine-readable min/max dimension ranges (v2 model, conditional) |
 | MANIFEST.json | - | Record count, file hashes, build metadata |
 | LICENSE | - | CC BY 4.0 legal code |
 
@@ -141,3 +142,7 @@ Archived version: https://doi.org/10.5281/zenodo.23610421 (Zenodo DOI 10.5281/ze
 - standards/ — one JSON file per standard with nominal dimensions, tolerances and weights where the standard defines them (din-933.json, iso-4032.json, iso-7089.json, ...), plus standards/index.json.
 - agent/agent-manifest.json — machine discovery manifest for AI agents: JSON index, MCP endpoint and tool list.
 - The same per-standard JSON files are published at https://lz-engineering.com/data/standards/ and are exposed through an MCP server at https://lz-engineering.com/mcp.
+
+## Dimension ranges (v2)
+
+The main CSV carries **nominal** s/k values (one value per size). dimension-ranges-v2.csv carries the **min/max ranges** used by the site size pages and MCP API, with verification_status=conditional until verified against purchased standard editions. source_size_page links each row to its public size page.

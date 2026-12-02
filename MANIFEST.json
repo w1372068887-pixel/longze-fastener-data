@@ -36,8 +36,8 @@
    "bytes": 18657
   },
   "README.md": {
-   "sha256": "4ae33a080b08a1003a9ba041ac5b0cbd39546fc8cc97d6d3a6f6c09a62160d93",
-   "bytes": 8068
+   "sha256": "c9243d78971bd453e9986ae3dd6b2f58d8a3326cf435b57c845eaecfaa1bb7c1",
+   "bytes": 8513
   },
   "standards/din-125-a.json": {
    "sha256": "98cb546df644c0e2aab32e46f2eb16e7c3b34bb60b877ae9f7b0bc8dcf1f6216",
@@ -90,6 +90,16 @@
   "standards/iso-7089.json": {
    "sha256": "85e01f35233b7a706ff4fc221e1cb299cda91d46e4ba9fec028641405032f1f3",
    "bytes": 6878
+  },
+  "dimension-ranges-v2.csv": {
+   "sha256": "c504f50c979268007ef24e81ae90c0666752ab9f9660ca41dc3456d01258e7ee",
+   "bytes": 15679
   }
+ },
+ "dimension_ranges": {
+  "file": "dimension-ranges-v2.csv",
+  "model": "fastener_dimensions.v2.json",
+  "records": 183,
+  "status": "conditional"
  }
 }
